@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Монетка</title>
+    <style>
+        body{
+            background: linear-gradient(135deg, gold,white);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            min-width: 400px;
+            padding: 25px 30px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-radius: 20px;
+            box-shadow: 4px 4px 20px rgba(0,0,0,0.3);
+        }
+        .container img {
+            width: 200px;
+            margin: 10px auto;
+            border-radius: 50%;
+            transition: transform 2s ease-in-out;
+
+
+        }
+        .container button{
+            display: block;
+            width: 180px;
+            margin: 0 auto;
+            background-color: #43f6f3;
+            border-radius: 10px;
+            border: none;
+            padding: 10px 10px;
+            transition: background 0.3s, transform 0.1s;
+        }
+        .container button:hover{
+            background: #43bdf6;
+        }
+        .container button:active{
+            transform: scale(0.95);
+        }
+        .container h2{
+            text-align: center;
+        }
+        .rotate{
+            transform: rotateX(2160deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Подбросить монетку</h2>
+        <img src="images/headik.jpg" alt="" id="coin">
+        <button>Мне повезет!</button>
+    </div>
+   <script src="script.js"></script>
+</body>
+</html>

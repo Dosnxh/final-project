@@ -1,0 +1,295 @@
+
+
+.special-gothic-expanded-one-regular {
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+body {
+    background: url(../images/bg.jpg);
+    padding-top: 100px;
+}
+.container{
+    width: 800px;
+    min-height: 700px;
+    background-color: white;
+    margin: 0 auto;
+    border: 10px solid white;
+}
+/* HEADER */
+header{
+  
+    height:150px;
+    margin-bottom: 10px;
+    display: flex;
+
+}
+.title-block{
+   
+    position: relative;
+    height: 100%;
+    width: 80%;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(../images/code.jpg) no-repeat center center / cover;
+    color: white;
+    font-size: 0.9em;
+}
+.title-block::after {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    left: 0;
+    top: 0;
+    opacity: 0.6;
+}
+.userpic{
+    width: 20%;
+    
+     height: 100%;
+     background: url(../images/iconn.jpg) no-repeat center center / cover;
+
+}
+#title {
+    position: relative;
+    z-index: 1;
+}
+/* NAVIGATION */
+nav ul {
+    display: flex;
+    background-color: #dfdbdb;
+    margin: 10px 0;
+}
+nav li a{
+    display: inline-block;
+    padding: 20px;
+    text-decoration: none;
+    color: #575252;
+    font-weight: bold;
+    border-right: 2px solid #d1cbcb;
+    transition: background-color 0.3s ease;
+}
+nav li a:hover{
+
+    background-color: #a7a3a3;
+}
+/* CONTENT-WRAPPER */
+.content-wrapper{
+    
+    display: flex
+    
+}
+.content{
+    
+    width: 70%;
+    padding: 20px;
+
+}
+.content p{
+    line-height: 20px;
+
+}
+h3{
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.sidebar{
+  
+    width: 30%; 
+    padding: 20px;
+
+}
+.skills li a {
+    display: inline-block;
+    padding: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+    transition: transform .5s ease-out;
+    font-weight: 500;
+}
+.skills li a:hover{
+    transform: translateX(10px);
+}
+.sidebar ul{
+    margin-bottom: 10px;
+}
+/* FOOTER */
+footer{
+    display: fixed;
+    right: 0;
+    bottom: 0;
+    color: white;
+    background-color: #010122;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.footer-wrapper{
+    width: 100%;
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.footer-logo{
+    font-size: 1.5em;
+
+}
+.footer-contact{
+    font-size: 1em;
+
+}
+.footer-contact p{
+    margin: 5px;
+
+}
+.footer-social{
+    display: flex;
+    margin: 15px;
+    gap: 5px;
+
+}
+.footer-social a{
+    color:white;
+    text-decoration: none;
+    font-size: 1.2em;
+
+}
+.footer-copy{
+    margin-top: 15px;
+    font-size: 0.9em;
+
+}
+.social-btn img{
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+
+}
+.social-btn:hover img{
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+.par{
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s;
+}
+.par:hover{
+    color: rgb(23, 23, 187);
+}
+
+/* ДЛЯ ПЛАНШЕТОВ */
+@media (max-width: 768px) {
+  body {
+    padding-top: 50px;
+  }
+  .container {
+    width: 90%;
+    border-width: 5px;
+  }
+
+  header {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .title-block,
+  .userpic {
+    width: 100%;
+    margin: 0;
+  }
+
+  .title-block {
+    height: 100px;
+  }
+
+  .userpic {
+    height: 330px;
+  }
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav li a {
+    border-right: none;
+    border-bottom: 1px solid rgb(209, 203, 203);
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .content,
+  .sidebar {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .content p {
+    padding-right: 10px;
+  }
+
+  .footer-wrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+/* ДЛЯ ТЕЛЕФОНОВ */
+@media (max-width: 480px) {
+  .title-block {
+    font-size: 20px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  nav li a {
+    padding: 15px;
+    font-size: 0.9em;
+  }
+
+  #toggle-button {
+    font-size: 0.9em;
+    padding: 8px 16px;
+  }
+
+  .footer-logo {
+    font-size: 1.2em;
+  }
+
+  .social-btn img {
+    width: 24px;
+    height: 24px;
+  }
+}

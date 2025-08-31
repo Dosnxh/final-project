@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container lato-regular">
+        <header>
+            <div class="title-block">
+                <h1 id="title" class="special-gothic-expanded-one-regular">Frontend developer</h1>
+            </div>
+            <div class="userpic"></div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#main" class="lato-bold">Main Info</a></li>
+                <li><a href="#about" class="lato-bold">About Me</a></li>
+                <li><a href="#contact" class="lato-bold">Contact Page</a></li>
+            </ul>
+        </nav>
+        <div class="content-wrapper">
+            <div class="content">
+                <h3 id="main">Main Info</h3>
+                <p>Привет! Меня зовут Султан, и я — начинающий веб-разработчик с большими планами.
+                    Я только вхожу в мир кода, но уже сейчас знаю: это — моё. Создавать, экспериментировать, превращать
+                    идеи в работающие интерфейсы — это заряжает и вдохновляет. Каждый день я учусь новому, и каждый шаг
+                    приближает меня к цели.</p>
+                <p>Я хочу уверенно освоить HTML, CSS и JavaScript, собрать свои первые проекты и начать развиваться как
+                    фронтенд-разработчик. В планах — набраться опыта, поработать над реальными задачами, расти шаг за
+                    шагом и постепенно выходить на профессиональный уровень.</p>
+                <h3 id="about">About Me</h3>
+                <p>Сейчас я изучаю HTML, CSS и JavaScript.
+                    Пробую делать простые страницы, верстаю по макетам и учусь лучше понимать структуру кода. Иногда
+                    что-то не получается с первого раза, но я стараюсь не останавливаться и двигаться вперёд шаг за
+                    шагом.</p>
+                <p>Хочу уверенно владеть базовыми технологиями, собрать небольшое портфолио и попробовать свои силы в
+                    реальных проектах. Главное — не спешить и продолжать развиваться.</p>
+                <p>Сейчас я учусь в школе программирования <b> <a href="https://hc-school.kz/" target="_blank"
+                            class="par">Happy Choice
+                            Programming School</a></b>.
+                    Это помогает мне двигаться в нужном направлении, получать поддержку и структурированно осваивать
+                    основы. Моя цель — научиться уверенно работать с базовыми технологиями и постепенно переходить к
+                    более сложным задачам и реальным проектам. </p>
+            </div>
+            <div class="sidebar">
+                <h3>Skills</h3>
+                <ul class="skills">
+                    <li><a href="https://ru.wikipedia.org/wiki/HTML " target="_blank">HTML</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/CSS" target="_blank">CSS</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/JavaScript" target="_blank">JS</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/Git" target="_blank">Git</a></li>
+                </ul>
+                <h3>Projects</h3>
+                <ul class="skills">
+                    <li><a href="games/calculator/index.html" target="_blank">Calculator</a></li>
+                    <li><a href="games/Таймауты и интервалы/index.html" target="_blank">Animation</a></li>
+                    <li><a href="games/Rps/index.html" target="_blank">Rock, paper, scissors </a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <footer class="footer " id="contact">
+        <div class="footer-wrapper">
+            <div class="footer-logo special-gothic-expanded-one-regular">My Website</div>
+            <div class="footer-contact">
+                <p>Email: maksot.s11@gmail.com</p>
+                <p>Phone: +7 778 498 1527</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-btn inst">
+                    <img src="images/logo/instagram.svg" alt="Instagram"></a>
+                <a href="#" class="social-btn wp">
+                    <img src="images/logo/whatsapp.svg" alt="Whatsapp">
+                </a>
+                <a href="#" class="social-btn tt">
+                    <img src="images/logo/tiktok.svg" alt="TikTok">
+                </a>
+            </div>
+        </div>
+        <p class="footer">&copy; 2025-<span id="year"></span>All rights reserved</p>
+    </footer>
+    <script src="current_year.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таймауты и интервалы</title>
+    <style>
+        button{
+            margin:10px auto;
+            padding: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(24, 95, 226);
+            transition: background-color 0.15s, transform 0.1s;
+        }
+        button:hover{
+            background-color:rgb(28, 28, 148);
+        }
+        button:active{
+            transform: scale(0.95);
+        }
+        .wrapper{
+            width: 500px;
+            height: 500px;
+            border: 3px solid rgb(25, 0, 136);
+            position: relative;
+            overflow: hidden;
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(10, 223, 194);
+            border-radius: 50%;
+            position: absolute;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="box"></div>
+    </div>
+    <button id="startBtn">Animation</button>
+    <script src="main.js"></script>    
+    <script src="script.js"></script>    
+</body>
+</html>
